@@ -8,20 +8,20 @@
 
 %define		module	PyQt6
 # minimal required sip version
-%define		sip_ver		6.15
+%define		sip_ver		6.17
 # last qt version covered by these bindings
 %define		qt_ver		6.0.0
 
 Summary:	Python bindings for the Qt6 toolkit
 Summary(pl.UTF-8):	Wiązania Pythona do toolkitu Qt6
 Name:		python3-%{module}
-Version:	6.11.0
-Release:	2
+Version:	6.12.1
+Release:	1
 License:	GPL v3
 Group:		Libraries/Python
 #Source0Download: https://pypi.org/simple/PyQt6/
 Source0:	https://files.pythonhosted.org/packages/source/p/pyqt6/pyqt6-%{version}.tar.gz
-# Source0-md5:	ac2dba4ef7d1a96fae954293957874d8
+# Source0-md5:	2fc7cfca4e5611c3aeba1f38cc0ff46a
 URL:		https://riverbankcomputing.com/software/pyqt/intro
 # most of BR comes from configure.py
 BuildRequires:	Qt6Bluetooth-devel >= %{qt_ver}
@@ -58,7 +58,7 @@ BuildRequires:	Qt6Widgets-devel >= %{qt_ver}
 BuildRequires:	Qt6Xml-devel >= %{qt_ver}
 BuildRequires:	dbus-devel >= 1
 BuildRequires:	pkgconfig
-BuildRequires:	python3-PyQt-builder >= 1.19
+BuildRequires:	python3-PyQt-builder >= 1.20
 BuildRequires:	python-dbus-devel >= 0.80
 BuildRequires:	python3-dbus >= 0.80
 BuildRequires:	python3-devel >= 1:3.10
@@ -255,6 +255,7 @@ rm -rf $RPM_BUILD_ROOT
 %attr(755,root,root) %{py3_sitedir}/PyQt6/QtQml.abi3.so
 %attr(755,root,root) %{py3_sitedir}/PyQt6/QtQuick.abi3.so
 %attr(755,root,root) %{py3_sitedir}/PyQt6/QtQuick3D.abi3.so
+%attr(755,root,root) %{py3_sitedir}/PyQt6/QtQuickControls2.abi3.so
 %attr(755,root,root) %{py3_sitedir}/PyQt6/QtQuickWidgets.abi3.so
 %attr(755,root,root) %{py3_sitedir}/PyQt6/QtRemoteObjects.abi3.so
 %attr(755,root,root) %{py3_sitedir}/PyQt6/QtSensors.abi3.so
@@ -297,6 +298,7 @@ rm -rf $RPM_BUILD_ROOT
 %{py3_sitedir}/PyQt6/QtQml.pyi
 %{py3_sitedir}/PyQt6/QtQuick.pyi
 %{py3_sitedir}/PyQt6/QtQuick3D.pyi
+%{py3_sitedir}/PyQt6/QtQuickControls2.pyi
 %{py3_sitedir}/PyQt6/QtQuickWidgets.pyi
 %{py3_sitedir}/PyQt6/QtRemoteObjects.pyi
 %{py3_sitedir}/PyQt6/QtSensors.pyi
