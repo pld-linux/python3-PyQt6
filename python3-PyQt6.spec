@@ -1,6 +1,6 @@
 #
 # Conditional build:
-%bcond_without	qtpdf	# QtPdf bindings
+%bcond_with	qtpdf	# QtPdf bindings
 
 %ifnarch %{x8664} aarch64
 %undefine	with_qtpdf
